@@ -1,6 +1,6 @@
 ## me!
 
-I'm a applied mathematics student on ICMC-USP (brazil), and my repositories are usually about codes I make for my classes/personal_projects. I've worked on a game called "Jeitinho Brasileiro" for an event called SEMCOMP, programming 5 minigames out of 36. If you've got interested in it, check it out on the pinned repository called "johncleyton/JogoSemcomp29".
+I'm a applied mathematics student on ICMC-USP (brazil), and my repositories are usually about codes I make for my classes/personal_projects. I've worked on a game called "Jeitinho Brasileiro" for an event called SEMCOMP, programming 5 minigames out of 36. If you've got interested in it, check it out on the pinned repository called "johncleyton/JogoSemcomp29" or https://johncleyton.itch.io/jeitinhobrasileiro.
 
 
 <!--
